@@ -23,7 +23,7 @@ class GarageTest {
 		garageAlbi = new Garage("Universite Champollion Albi");
 	}
 
-	@Test
+		@Test
 	void lesVoituresSontBienInitialisees() {
 		// Given: une voiture après initialisation
 		// Then: la voiture n'est pas dans un garage
